@@ -1,0 +1,5 @@
+D:\Account Registration\Form2\obj\Debug\Form2.csproj.AssemblyReference.cache
+D:\Account Registration\Form2\obj\Debug\Regitration.Accountregistration.resources
+D:\Account Registration\Form2\obj\Debug\Form2.Properties.Resources.resources
+D:\Account Registration\Form2\obj\Debug\Form2.csproj.GenerateResource.cache
+D:\Account Registration\Form2\obj\Debug\Form2.csproj.CoreCompileInputs.cache
